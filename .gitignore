@@ -1,0 +1,38 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python cache/bytecode
+__pycache__/
+*.py[cod]
+*.so
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs and backups
+*.log
+*.out
+*.bak
+
+# Environment folders
+env/
+venv/
+*.env
+*.venv
+*.egg-info/
+.anaconda_backup/
+anaconda_projects/
+
+# Model weights (optional)
+*.h5
+*.hdf5
+*.ckpt
+*.pb
+*.tflite
+
+# VSCode settings (optional)
+.vscode/
+
+# __ Leave GTSRB tracked __
+# GTSRB/     ← REMOVED so dataset stays in repo

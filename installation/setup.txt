@@ -1,0 +1,26 @@
+# Setup Instructions for Sign Prediction Model
+
+1. Create Virtual Environment
+-----------------------------
+conda create --name signpredictionmodel python=3.10
+conda activate signpredictionmodel
+
+2. Install Dependencies
+-----------------------
+pip install -r installation/requirements.txt
+
+3. Dataset Placement
+--------------------
+Download the GTSRB dataset from:
+https://benchmark.ini.rub.de/?section=gtsrb&subsection=dataset
+
+After extracting, place the folders in the repo:
+SignPredictionModel/
+└── GTSRB/
+    ├── Train/
+    ├── Test/
+    └── Meta.csv, Train.csv, Test.csv
+
+4. Run Model
+------------
+Open image_processing.ipynb in Jupyter or VS Code and run all cells.
